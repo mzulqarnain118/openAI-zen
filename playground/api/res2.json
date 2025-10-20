@@ -1,0 +1,12 @@
+{
+  "audio_files": [
+    { "verse_key": "16:125", "url": "AbdulBaset/Murattal/mp3/016125.mp3" }
+  ],
+  "pagination": {
+    "per_page": 10,
+    "current_page": 1,
+    "next_page": null,
+    "total_pages": 1,
+    "total_records": 1
+  }
+}
